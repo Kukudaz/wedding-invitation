@@ -1,0 +1,23 @@
+@font-face {
+    font-family: 'Nanum Myeongjo';
+    font-style: normal;
+    font-weight: 400;
+    src: url(assets/NanumMyeongjo_ebf43b91519b5dc9.eot);
+    src: url(assets/NanumMyeongjo_4438830d1f3fcbdb.eot) format("embedded-opentype"), url(assets/NanumMyeongjo_2200abf5128efe5d.woff) format("woff"), url(assets/NanumMyeongjo_3ace96c3c5f97e70.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'Nanum Myeongjo';
+    font-style: normal;
+    font-weight: 700;
+    src: url(assets/NanumMyeongjoBold_7df341cf16706b23.eot);
+    src: url(assets/NanumMyeongjoBold_7c9da6208d413080.eot) format("embedded-opentype"), url(assets/NanumMyeongjoBold_f494222dabf06ea1.woff) format("woff"), url(assets/NanumMyeongjoBold_f1fdeeda8242d6af.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'Nanum Myeongjo';
+    font-style: normal;
+    font-weight: 800;
+    src: url(assets/NanumMyeongjoExtraBold_d66d2715f0ab1be7.eot);
+    src: url(assets/NanumMyeongjoExtraBold_4bc32fd7e8b03e62.eot) format("embedded-opentype"), url(assets/NanumMyeongjoExtraBold_9fb64042dd0313e2.woff) format("woff"), url(assets/NanumMyeongjoExtraBold_33dfd34d327ac1a2.ttf) format("truetype");
+}

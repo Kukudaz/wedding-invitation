@@ -1,0 +1,47 @@
+@font-face {
+    font-family: 'NanumSquare';
+    src: url(assets/NanumSquareR_8da06937b147175b.eot);
+    src: url(assets/NanumSquareR_e31b383e1250cdeb.eot) format("embedded-opentype"), url(assets/NanumSquareR_d7caf4f341021e29.woff) format("woff"), url(assets/NanumSquareR_eb4a83a898eca53f.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumSquareLight';
+    src: url(assets/NanumSquareL_b73031450d76fd4c.eot);
+    src: url(assets/NanumSquareL_29dc84553cafd4d1.eot) format("embedded-opentype"), url(assets/NanumSquareL_981f156dc8713f58.woff) format("woff"), url(assets/NanumSquareL_770d781aea2d2687.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumSquareExtraBold';
+    src: url(assets/NanumSquareEB_33bd0850cb12cd97.eot);
+    src: url(assets/NanumSquareEB_b3fff9c0b48a5554.eot) format("embedded-opentype"), url(assets/NanumSquareEB_b884ba79bafb5f60.woff) format("woff"), url(assets/NanumSquareEB_d5c49f2b18836dce.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumSquareBold';
+    src: url(assets/NanumSquareB_2d03339c11f737af.eot);
+    src: url(assets/NanumSquareB_584e250b484a2309.eot) format("embedded-opentype"), url(assets/NanumSquareB_ba36f2f18bc5f0e5.woff) format("woff"), url(assets/NanumSquareB_7c3b6f9ad489a436.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumSquareAcR';
+    src: url(assets/NanumSquare_acR_6696c775f802009e.eot);
+    src: url(assets/NanumSquare_acR_6462f43faca5f3ee.eot) format("embedded-opentype"), url(assets/NanumSquare_acR_74f31f5d0db86740.woff) format("woff"), url(assets/NanumSquare_acR_cfb0da19b32ab534.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumSquareAcL';
+    src: url(assets/NanumSquare_acL_73671ad448feaa19.eot);
+    src: url(assets/NanumSquare_acL_586680b90f10340f.eot) format("embedded-opentype"), url(assets/NanumSquare_acL_fdb31cb8b7617f32.woff) format("woff"), url(assets/NanumSquare_acL_d14b371cae780216.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumSquareAcEB';
+    src: url(assets/NanumSquare_acEB_1774a1cbeea8697a.eot);
+    src: url(assets/NanumSquare_acEB_6db844d1ec11762d.eot) format("embedded-opentype"), url(assets/NanumSquare_acEB_031af7ec95a00ba8.woff) format("woff"), url(assets/NanumSquare_acEB_5f96b8f047ca7a8a.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumSquareAcB';
+    src: url(assets/NanumSquare_acB_79640db1bf10a1a1.eot);
+    src: url(assets/NanumSquare_acB_f85ca47437bc1730.eot) format("embedded-opentype"), url(assets/NanumSquare_acB_068e3d0a98560952.woff) format("woff"), url(assets/NanumSquare_acB_6ebcfbc3d6ea9dbe.ttf) format("truetype");
+}

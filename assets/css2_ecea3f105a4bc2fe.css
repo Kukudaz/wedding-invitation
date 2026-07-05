@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Eczar';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/BXR2vF3Pi-DLmxcpJB-qbNTyTMDXHd6WqQ_1ab4c4cd5dbe4cd0.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Eczar';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/BXR2vF3Pi-DLmxcpJB-qbNTyTMDXw9mWqQ_2dfb8aa42bc95197.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Libre Baskerville';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/kmKUZrc3Hgbbcjq75U4uslyuy4kn0olVQ-LglH6T17uj8Q4SCQ_472c70684151da84.ttf) format('truetype');
+}

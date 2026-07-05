@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Nanum Gothic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/PN_3Rfi-oW3hYwmKDpxS7F_z_g_97cf34f1c837eef3.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Nanum Gothic';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/PN_oRfi-oW3hYwmKDpxS7F_LQv37zg_03bfdda3f35cda82.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Nanum Gothic';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(assets/PN_oRfi-oW3hYwmKDpxS7F_LXv77zg_7f3abedad5412fb1.ttf) format('truetype');
+}

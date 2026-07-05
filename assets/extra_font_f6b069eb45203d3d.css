@@ -1,0 +1,54 @@
+﻿@charset "UTF-8";
+@import url(assets/jejugothic_2b39ac2a30e70df1.css); /* font-family: 'Jeju Gothic', sans-serif; */
+@import url(assets/jejumyeongjo_9f8537cdad8cd526.css); /* font-family: 'Jeju Myeongjo', serif; */
+@import url(assets/jejuhallasan_6ed8795176875227.css); /* font-family: 'Jeju Hallasan', cursive; */
+@import url(assets/kopubbatang_b016f9f352a67bcd.css); /* font-family: 'KoPub Batang', serif; */
+@import url(assets/hanna_e8edcc82444a6e99.css); /* font-family: 'Hanna', sans-serif; */
+@import url('assets/css2_ecea3f105a4bc2fe.css');
+
+@font-face {
+    font-family: 'Arita-buri-SemiBold';
+    src: url('assets/Arita-buri-SemiBold_a50d1b69ac2d40d5.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: '116angmuburi';
+    src: url('assets/116angmuburi_4da4251c1213d990.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'S-CoreDream-3Light';
+    src: url('assets/S-CoreDream-3Light_fccbf87a9f708b41.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'S-CoreDream-4Regular';
+    src: url('assets/S-CoreDream-4Regular_c8bed9650a288840.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Cafe24SsurroundAir';
+    src: url('assets/Cafe24SsurroundAir_d68c900d4da5cbeb.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'PyeongChangPeace-Bold';
+    src: url('assets/PyeongChangPeace-Bold_154912d62b393c07.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'PyeongChangPeace';
+    src: url('assets/PyeongChangPeace-Light_19f5f51c2efdf9f4.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+}

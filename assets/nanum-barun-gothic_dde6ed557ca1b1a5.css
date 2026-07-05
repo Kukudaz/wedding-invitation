@@ -1,0 +1,23 @@
+@font-face {
+    font-family: 'NanumBarunGothic';
+    src: url(assets/NanumBarunGothicWeb_e89806ecb5128f12.eot);
+    src: url(assets/NanumBarunGothicWeb_08b31185a05b9e31.eot) format("embedded-opentype"), url(assets/NanumBarunGothicWeb_bfc9960d46bcc9d3.woff) format("woff"), url(assets/NanumBarunGothicWeb_9efae600ba6b22b3.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumBareunGothicLight';
+    src: url(assets/NanumBarunGothicWebLight_a2f202ec5b5c25f4.eot);
+    src: url(assets/NanumBarunGothicWebLight_e739bd1c62555e33.eot) format("embedded-opentype"), url(assets/NanumBarunGothicWebLight_08b28a3843d6e85e.woff) format("woff"), url(assets/NanumBarunGothicWebLight_c60667d67ca48c39.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumBarunGothicBold';
+    src: url(assets/NanumBarunGothicWebBold_9242a752f1babbaf.eot);
+    src: url(assets/NanumBarunGothicWebBold_4bd2175eefe08636.eot) format("embedded-opentype"), url(assets/NanumBarunGothicWebBold_4d70f00ddd2308b3.woff) format("woff"), url(assets/NanumBarunGothicWebBold_8fb0b3d01123113e.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumBareunGothicUltraLight';
+    src: url(assets/NanumBarunGothicWebUltraLight_774b156999a7ae39.eot);
+    src: url(assets/NanumBarunGothicWebUltraLight_6462728edd02c7c0.eot) format("embedded-opentype"), url(assets/NanumBarunGothicWebUltraLight_911189c88181ad6d.woff) format("woff"), url(assets/NanumBarunGothicWebUltraLight_ce38c1d46131a079.ttf) format("truetype");
+}

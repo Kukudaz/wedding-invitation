@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'NanumBarunpen';
+    src: url(assets/NanumBarunpenR_0ea6814e3cef8e0d.eot);
+    src: url(assets/NanumBarunpenR_26107a7202291086.eot) format("embedded-opentype"), url(assets/NanumBarunpenR_2030316aaefe6e1c.woff) format("woff"), url(assets/NanumBarunpenR_3658c1ec4daa8f50.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: 'NanumBarunpenB';
+    src: url(assets/NanumBarunpenB_7eb9e5a8a709f667.eot);
+    src: url(assets/NanumBarunpenB_ed9c1489d95b79b0.eot) format("embedded-opentype"), url(assets/NanumBarunpenB_85cefd3613ad90d3.woff) format("woff"), url(assets/NanumBarunpenB_5a44554df9b6cbc5.ttf) format("truetype");
+}
