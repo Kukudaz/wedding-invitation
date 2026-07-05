@@ -101,20 +101,36 @@ $(function () {
 	notUseIe();
 
 	const myAudio = document.getElementById("mp3_player");
+	function playBgm() {
+		if (!myAudio) return;
+		var playPromise = myAudio.play();
+		$(".bgm_play_btn").addClass("pause");
+		if (playPromise && typeof playPromise.catch === "function") {
+			playPromise.catch(function () {
+				$(".bgm_play_btn").removeClass("pause");
+			});
+		}
+	}
+
 	/* BGM PLAY */
 	$('.bgm_play_btn').on('click', function () {
-		$(this).toggleClass('pause');
-
-		if($(this).hasClass("pause")){
-			myAudio.play();
-		}else {
+		if ($(this).hasClass("pause")) {
+			$(this).removeClass("pause");
 			myAudio.pause();
+		} else {
+			playBgm();
+		}
+	});
+
+	$(document).one('touchstart click', function () {
+		if ($("#Bgm_Auto_Use_YN").val() == "Y" && !$(".bgm_play_btn").hasClass("pause")) {
+			playBgm();
 		}
 	});
 
 	setTimeout(function () {
 		if ($("#Bgm_Auto_Use_YN").val() == "Y") {
-			$(".bgm_play_btn").trigger("click");
+			playBgm();
 		}
 	}, 3200);
 
